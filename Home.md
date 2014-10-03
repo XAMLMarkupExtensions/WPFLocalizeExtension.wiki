@@ -1,0 +1,1 @@
+The old wiki can be found here: https://wpflocalizeextension.codeplex.com/documentation
