@@ -1,4 +1,4 @@
-You have to initialize the localization engine in order to get values at design-time and to set up default dictionaries and assemblies (refer to Multiple assemblies and dictionaries).
+You have to initialize the localization engine in order to get values at design-time and to set up default dictionaries and assemblies (refer to [Multiple assemblies and dictionaries](Multiple-assemblies-and-dictionaries)).
 
 First of all, create a _xmlns_ reference to "http://wpflocalizeextension.codeplex.com". The next step is to set the design time culture as well as default assembly and dictionary where the resource is located:
 ```xaml
