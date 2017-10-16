@@ -2,7 +2,7 @@
 * [Localization](Localization) 
 * [MarkupExtension basics](MarkupExtension-basics)
 * [Supported platforms](Supported-platforms)
-* [Change log](Change-log)
+* [**Change log**](Change-log)
 
 ### Usage
 * [Installation and dependencies](Installation-and-dependencies)
