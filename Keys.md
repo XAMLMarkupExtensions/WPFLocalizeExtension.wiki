@@ -4,7 +4,7 @@ Keys are entered either directly after the extension name (constructor syntax - 
 <Button Content="{lex:Loc Key=Test}" />
 ```
 ### Automatic key retrieval
-If the control already got or can get a value for its Name or x:Name property, the key may be neglected, provided, that a key exists that matches one of the following criteria (checked in exactly this order): 
+If the control already got or can get a value for its _Name_ or _x:Name_ property, the key may be neglected, provided, that a key exists that matches one of the following criteria (checked in exactly this order): 
 
 * _ControlName_PropertyName_ 
 * _ControlName_
