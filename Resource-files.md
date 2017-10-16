@@ -6,7 +6,7 @@ Now, populate the resource files with your key/value pairs. Be sure to have the 
 
 ## Pay attention to:
 * The correct naming scheme of culture-specific resource files 
-* The Custom Tool property of the main resource file (ResXFileCodeGenerator), the others leave this field empty 
+* The _Custom Tool_ property of the main resource file (ResXFileCodeGenerator), the others leave this field empty 
 * The _Build_ Action property of all resource files (Embedded Resource) 
 * The access modifier, if needed 
 * Consistent key naming 
