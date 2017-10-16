@@ -29,3 +29,7 @@ The library is under static development in order to improve it continuously with
 * Small bug fixes 
 * Source code transferred to GitHub 
 * Deployment over NuGet
+
+***
+Previous topic: [Supported platforms](Supported-platforms)  
+Next topic: [Installation and dependencies](Installation-and-dependencies)
