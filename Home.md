@@ -19,4 +19,5 @@
 * [NeutralResourcesLanguage in Assembly Manifest](Common-mistakes#neutralresourceslanguage-in-assembly-manifest)
 * [Bad ResX Filename](Common-mistakes#bad-resx-filename)
 
+***
 The old wiki can be found here: https://wpflocalizeextension.codeplex.com/documentation
