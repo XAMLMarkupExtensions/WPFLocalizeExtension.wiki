@@ -7,8 +7,9 @@ You may change the values of **ResxLocalizationProvider.DefaultAssembly** and **
 You may also define the assembly or dictionary that will be used at each instance of LocExtension by using their properties _Assembly_ or _Dict_ respectively. Alternatively, you may use the constructor syntax already described for the keys. The following three buttons will have the same text:
 ```xaml
 <Button Content="{lex:Loc MyAssembly:MyResource:Test}" />
-<Button Content="{lex:Loc Test, Assembly=MyAssembly, Dict=MyResource}" />
-<Button Content="{lex:Loc Key=Test, Assembly=MyAssembly, Dict=MyResource}" />
+// If you need different Assembly or Dic you should use the attached properties of ResxLocalizationProvider
+<Button Content="{lex:Loc Test}" />
+<Button Content="{lex:Loc Key=Test}" />
 ```
 ### Assembly name differing from the default namespace
 This scenario is supported by the ResxLocalizationProvider. In case you have several resource files in a single assembly with the same name but in different namespaces, you have to provide a qualified name of your dictionary.
